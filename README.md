@@ -1,30 +1,71 @@
-# Hi, I'm Kaiya 👋
+<p align="center">
+  <img src="media/banner.png" alt="Kittyland: a cozy neon night of little desk companions" width="100%">
+</p>
 
-I build with AI, mostly because it's the most fun thing I know: multi-agent systems, local models, AI apps and games.
+<h1 align="center">Hi, I'm Kaiya 👋</h1>
 
-## What I'm building right now
+<p align="center">
+  I build <b>Kittyland</b>: little devices, games and tools that make a home feel alive.<br>
+  I design and direct, and I test every build myself. <b>AI agent teams write most of the code.</b>
+</p>
 
-- **An agent crew with an overseer.** Several AI coding agents from different providers (Claude, Codex, open models) work as one team: an overseer plans and checks the work, helpers build, two different models review every release, and a backup overseer on another provider can take over if the main one goes down.
-- **A robot playtester for my Game Boy game.** A Go-Explore agent plays my original Game Boy Color game in an emulator and maps where it can and can't reach, to find dead ends and invisible walls before a person does.
-- **Private, on-device AI.** Local models on my own laptop, including a diary companion that never leaves the house.
-- **Desk robots.** Little ESP32 companions with their own voices, moods and chirps.
+<!-- KAIYA: optional one line about you, your choice. e.g. 10+ years on the radio · tech since 2007 · pre-med sciences -->
 
-## How I like to work
+I say the AI part up front because directing AI teams well *is* the craft: clear briefs, hard gates, real tests, and a human trying every feature on the real device.
 
-- Tests I can trust: I plant bugs on purpose to check that the tests actually catch them.
-- Privacy first: personal data stays local, and helpers only ever see code.
-- Small, honest steps, and a lot of curiosity.
+## ✨ What I build
 
-## Things you can look at
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="media/mochi.gif" alt="Mochi-chan, a pink blob companion on a small screen in a hand" width="100%"><br>
+<b>Mochi-chan</b><br>
+<sub>An ESP32-S3 desk companion with moods, voices and play. The crew's first friend.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="media/ultron.gif" alt="Ultron, a red angular cat face with a digital clock" width="100%"><br>
+<b>Ultron (Warden Mk II)</b><br>
+<sub>A desk companion board with its own firmware, its own opinions, and a personality it wrote itself.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="media/watch.gif" alt="A small black watch with a fiery orange orb on screen" width="100%"><br>
+<b>The watch</b><br>
+<sub>An ESP32-C6 AMOLED wrist board. Hold it, ask JARVIS, and hear the answer from your wrist. There's also a Glance face, one-tap capture and flashcards.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="media/dashboard.png" alt="The Capture dashboard on a phone, comparing two drafts of a video side by side" width="100%"><br>
+<b>Capture dashboard + the crew</b><br>
+<sub>My command center, run by a crew of named AI agents. Each has a charter and a lane, and nothing ships without tests and my yes.</sub><br>
+<!-- write-up link when public -->
+</td>
+<td width="33%" align="center" valign="top">
+<img src="media/crew-flight.gif" alt="Crew Flight gameplay: a wireframe ring flight with crew ships, captured from an emulator" width="100%"><br>
+<b><a href="https://github.com/tyrannon/crew-flight">Crew Flight on Game Boy Color</a></b><br>
+<sub>Real-time 3D wireframe flight at 30 fps in GBDK, with the whole crew as wingmen. There's also a WebGL version.</sub><br>
+<sub><a href="https://github.com/tyrannon/crew-flight">Play the ROM →</a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="media/little-paradise.gif" alt="Little Paradise: a pixel-art farm with a stone path and a pond" width="100%"><br>
+<b>Little Paradise</b><br>
+<sub>My original Game Boy Color game, made in GB Studio. Cozy, playable, and growing week by week.</sub>
+</td>
+</tr>
+</table>
 
-- [stylemuse](https://github.com/tyrannon/stylemuse): an AI virtual closet app (React Native + GPT-4o Vision)
-- [codeagent](https://github.com/tyrannon/codeagent): a fully local Claude Code-style terminal assistant (Ollama)
-- [card-price-tracker](https://github.com/tyrannon/card-price-tracker): AI screenshot scanning for trading-card prices (Next.js)
-- [claude-prompter](https://github.com/tyrannon/claude-prompter): a prompt-suggestion CLI for Claude and GPT-4o
-- [codevoice](https://github.com/tyrannon/codevoice): listen to AI responses on macOS (Swift)
-- [TempWidget](https://github.com/tyrannon/TempWidget): big, readable CPU/GPU temps on Windows
-- Unreal Engine games: [Building Escape](https://github.com/tyrannon/UE4BuildingEscape), [Toon Tanks](https://github.com/tyrannon/UE4ToonTanks), [TripleX](https://github.com/tyrannon/UE4TripleX)
+## 🛠️ How the crew works
 
-More coming soon, starting with **many-brains**, the toolkit behind my agent crew.
+| Rule | In practice |
+|---|---|
+| **Helpers type, leads verify** | Every build names who typed it. The lead re-runs the tests, breaks the code on purpose to prove the tests catch it, and reads the diff. |
+| **A human can reach it, or it isn't done** | Done means the real button on the real device. Green unit tests aren't enough. |
+| **Hard gates** | Releases, firmware and anything public each have a gate and need my own yes. |
 
-Background: years of business analysis and software implementation, now pointed at the thing I love.
+## 📌 Find me
+
+<p>
+  🎬 <b>YouTube</b>: <!-- channel link --> coming soon &nbsp;·&nbsp;
+  🗂️ <b>Portfolio</b>: <!-- link --> coming soon &nbsp;·&nbsp;
+  🧩 <b>Showcase</b>: <a href="https://github.com/tyrannon/crew-flight">crew-flight</a>, with more pinned below as each one goes public
+</p>
