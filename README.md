@@ -29,7 +29,7 @@ I say the AI part up front because directing AI teams well *is* the craft: clear
 </td>
 <td width="33%" align="center" valign="top">
 <img src="media/watch.gif" alt="A small black watch with a fiery orange orb on screen" width="100%"><br>
-<b>The watch</b><br>
+<b><a href="https://github.com/tyrannon/esp32-c6-wrist-jarvis">The watch</a></b><br>
 <sub>An ESP32-C6 AMOLED wrist board. Hold it, ask JARVIS, and hear the answer from your wrist. There's also a Glance face, one-tap capture and flashcards.</sub>
 </td>
 </tr>
@@ -67,5 +67,5 @@ I say the AI part up front because directing AI teams well *is* the craft: clear
 <p>
   🎬 <b>YouTube</b>: <!-- channel link --> coming soon &nbsp;·&nbsp;
   🗂️ <b>Portfolio</b>: <!-- link --> coming soon &nbsp;·&nbsp;
-  🧩 <b>Showcase</b>: <a href="https://github.com/tyrannon/crew-flight">crew-flight</a>, with more pinned below as each one goes public
+  🧩 <b>Showcase</b>: <a href="https://github.com/tyrannon/crew-flight">crew-flight</a>, <a href="https://github.com/tyrannon/esp32-c6-wrist-jarvis">esp32-c6-wrist-jarvis</a>, with more pinned below as each one goes public
 </p>
